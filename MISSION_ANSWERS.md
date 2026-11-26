@@ -73,8 +73,8 @@ content-type: application/json
 ## Part 3: Cloud Deployment
 
 ### Exercise 3.1 / 3.2: Deploy Agent Part 6 lên Cloud
-- **Nền tảng:** *(Điền Railway hoặc Render sau khi deploy)*
-- **URL Public:** *(Điền URL sau khi deploy ở CP6)*
+- **Nền tảng:** Railway
+- **URL Public:** https://k5-l3b-day14-nguyenducminh-2a202603765-deploymen-production.up.railway.app
 - **Screenshots:** `screenshots/dashboard.png`, `screenshots/running.png`, `screenshots/test.png`
 
 ### So sánh `railway.toml` vs `render.yaml`

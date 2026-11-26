@@ -1,33 +1,33 @@
 # Deployment Information
 
 ## Public URL
-https://your-agent.railway.app
+https://k5-l3b-day14-nguyenducminh-2a202603765-deploymen-production.up.railway.app
 
 ## Platform
-Railway (hoặc Render)
+Railway
 
 ## Test Commands
 
 ### 1. Health Check (200)
 ```bash
-curl -sS -o /dev/null -w '%{http_code}\n' "https://your-agent.railway.app/health"
+curl -sS -o /dev/null -w '%{http_code}\n' "https://k5-l3b-day14-nguyenducminh-2a202603765-deploymen-production.up.railway.app/health"
 ```
 
 ### 2. Readiness Check (200)
 ```bash
-curl -sS -o /dev/null -w '%{http_code}\n' "https://your-agent.railway.app/ready"
+curl -sS -o /dev/null -w '%{http_code}\n' "https://k5-l3b-day14-nguyenducminh-2a202603765-deploymen-production.up.railway.app/ready"
 ```
 
 ### 3. Auth Check — Missing Key (401)
 ```bash
-curl -sS -o /dev/null -w '%{http_code}\n' -X POST "https://your-agent.railway.app/ask" \
+curl -sS -o /dev/null -w '%{http_code}\n' -X POST "https://k5-l3b-day14-nguyenducminh-2a202603765-deploymen-production.up.railway.app/ask" \
   -H 'Content-Type: application/json' \
   -d '{"question":"Hello"}'
 ```
 
 ### 4. API Test — Valid Key (200)
 ```bash
-curl -sS -o /dev/null -w '%{http_code}\n' -X POST "https://your-agent.railway.app/ask" \
+curl -sS -o /dev/null -w '%{http_code}\n' -X POST "https://k5-l3b-day14-nguyenducminh-2a202603765-deploymen-production.up.railway.app/ask" \
   -H 'Content-Type: application/json' \
   -H "X-API-Key: $AGENT_API_KEY" \
   -d '{"question":"Hello"}'
